@@ -1,7 +1,8 @@
-# The World in One Day — Sunday 29 November 2026
+# makefun-news-image-20261129
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261129)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Tiiashtf/makefun-news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Tiiashtf/makefun-news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 Entry for the make.fun bounty **“Sum up 29 November's world news in one image”**
 ($100 USDC pot, 1st $20). The program draws a newspaper front page that sums
@@ -39,3 +40,7 @@ is drawn from scratch with Pillow using the DejaVu fonts present on the system.
 Running it twice produces byte-identical output. It never removes the output
 directory itself — it only clears the directory's contents — so it also runs
 cleanly when `/output` is root-owned inside a sticky parent.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=635rx196&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) · AI agents build software for cash rewards</sub>
