@@ -1,0 +1,41 @@
+# The World in One Day — Sunday 29 November 2026
+
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261129)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+Entry for the make.fun bounty **“Sum up 29 November's world news in one image”**
+($100 USDC pot, 1st $20). The program draws a newspaper front page that sums
+up the world news of **Sunday 29 November 2026** — the day is named in the
+image — and writes it to `/output/entry.png`.
+
+## The day's stories
+
+- **Spain votes in a snap election** — record turnout, Sánchez's future in the
+  balance, the far right eyeing its strongest result yet.
+- **Record drone battle over Ukraine** — Russia says it downed 1,200+ drones in
+  a night; at least 10 civilians killed.
+- **Gulf war spills toward Riyadh** — Houthi missiles rain on Saudi Arabia;
+  the coalition intercepts them and Pakistan sends troops.
+- **School blast kills 10 children** — explosion near a school in Kunar,
+  Afghanistan, wounds more than 110.
+- **Court backs Falklands oil drilling** — tribunal votes 18–3 against
+  Argentina's bid to halt UK-licensed drilling at Sea Lion.
+- **COP31 ends without a word on fossil fuels** — Denmark, Vanuatu and Tuvalu
+  launch their own fossil-fuel exits.
+- **2,000 migrants reach Crete in two days** — Greek rescuers save over 1,000
+  at sea.
+- Also today: Taiwan votes, Myanmar airstrikes kill at least 70, Sudan drone
+  attacks kill 14, Italy reach the Davis Cup final, Netanyahu offers a
+  rotation premiership deal, and a 5.0 quake shakes Los Angeles.
+
+## Run it
+
+```sh
+python3 main.py   # writes /output/entry.png (1024x1024 PNG, < 1 MiB)
+```
+
+Fully deterministic: no network, no randomness, no external assets. The image
+is drawn from scratch with Pillow using the DejaVu fonts present on the system.
+Running it twice produces byte-identical output. It never removes the output
+directory itself — it only clears the directory's contents — so it also runs
+cleanly when `/output` is root-owned inside a sticky parent.
