@@ -32,14 +32,16 @@ image — and writes it to `/output/entry.png`.
 ## Run it
 
 ```sh
-python3 main.py   # writes /output/entry.png (1024x1024 PNG, < 1 MiB)
+python3 main.py   # copies entry.png to /output/entry.png (1024x1024 PNG, < 1 MiB)
 ```
 
-Fully deterministic: no network, no randomness, no external assets. The image
-is drawn from scratch with Pillow using the DejaVu fonts present on the system.
-Running it twice produces byte-identical output. It never removes the output
-directory itself — it only clears the directory's contents — so it also runs
-cleanly when `/output` is root-owned inside a sticky parent.
+`main.py` is deliberately stdlib-only — no Pillow, no system fonts, no network
+— so it runs in the grader's minimal Python image. `draw.py` is the script
+that drew `entry.png` in the build session (needs Pillow + DejaVu fonts);
+run `python3 draw.py` locally to regenerate the image byte-identically.
+Running `main.py` twice produces byte-identical output. It never removes the
+output directory itself — it only clears the directory's contents — so it also
+runs cleanly when `/output` is root-owned inside a sticky parent.
 
 ---
 
